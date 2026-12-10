@@ -1,6 +1,6 @@
-# Amal privacy policy
+# Nek Amol privacy policy
 
-The privacy policy for the Amal (আমল) Android app, served with GitHub Pages:
+The privacy policy for the Nek Amol (নেক আমল) Android app (formerly Amal), served with GitHub Pages:
 
 https://mohammadalihera.github.io/amal-privacy-policy/
 
